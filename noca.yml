@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/ai-form-builder-demo/
 one_liner: A prompt creates a public vendor intake form that shows a signer name and signature only when a contract is needed, then downloads the submission.
 product: AI Form Builder
 product_url: https://noca.ai/ai-form-builder/
-demo_url:
+demo_url: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397fe7b760b542c6c0110de6e581fcad4ccfb2b65
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=ai-form-builder-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=ai-form-builder-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-jotform/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the form is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live form linked in this repo. It is the Noca form built from the prompt. This repository does not reimplement the form.
   - q: When does the signature field appear?
     a: Only when the visitor says a contract is needed. Otherwise the form asks for company and country and does not show the signer name or signature.
   - q: What should happen on submit?

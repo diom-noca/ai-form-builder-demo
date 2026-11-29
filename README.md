@@ -1,12 +1,12 @@
 # Build a vendor intake form with a signature
 
-The [AI Form Builder](https://noca.ai/ai-form-builder/) builds a business form from a prompt, including conditional fields and a signature. This demo is a vendor intake form that asks for a signer only when a contract is needed.
+The [AI Form Builder](https://noca.ai/ai-form-builder/) builds a business form from a prompt, including conditional fields and a signature. This demo is that prompt and the [live vendor form](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397fe7b760b542c6c0110de6e581fcad4ccfb2b65) Noca built from it.
 
 ## What the demo does
 
 The form asks for the company, the country, and whether a contract is needed. If the answer is yes, it shows a signer name and a signature field. On submit, the visitor downloads the completed record.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in. Do not use real vendor data.
+Open the live form at https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397fe7b760b542c6c0110de6e581fcad4ccfb2b65. Do not use real vendor data.
 
 ## Flow
 
@@ -20,10 +20,10 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the form.
-3. Submit once with no contract, then once with a contract, and confirm the signature appears only the second time.
-4. Download the completed record.
+1. Open the live demo: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397fe7b760b542c6c0110de6e581fcad4ccfb2b65
+2. Submit once with no contract, then once with a contract, and confirm the signature appears only the second time.
+3. Download the completed record.
+4. To rebuild it, paste the prompt below into Noca.
 5. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=ai-form-builder-demo).
 
 ## The exact prompt
@@ -34,13 +34,13 @@ Create a public vendor intake form. Ask for company, country, and whether a cont
 
 ## How it works
 
-The prompt describes the fields and the condition. Noca builds the form, hides the signature block until a contract is needed, and returns a download on submit. This repository stores the prompt and the product links. It does not imitate the form with a local page. When you publish the view URL, that link becomes the live demo.
+The prompt describes the fields and the condition. Noca builds the form, hides the signature block until a contract is needed, and returns a download on submit. This repository stores the prompt and the product links. It does not imitate the form with a local page. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the form is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live form linked in this repo. It is the Noca form built from the prompt. This repository does not reimplement the form.
 
 ### When does the signature field appear?
 
