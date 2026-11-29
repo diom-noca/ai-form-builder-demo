@@ -1,0 +1,50 @@
+repo: ai-form-builder-demo
+title: Build a vendor intake form with a signature
+github: https://github.com/diom-noca/ai-form-builder-demo
+pages: https://diom-noca.github.io/ai-form-builder-demo/
+one_liner: A prompt creates a public vendor intake form that shows a signer name and signature only when a contract is needed, then downloads the submission.
+product: AI Form Builder
+product_url: https://noca.ai/ai-form-builder/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=ai-form-builder-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=ai-form-builder-demo
+sample_href:
+topics:
+  - ai-form-builder
+  - forms
+  - conditional-logic
+  - e-signature
+  - no-code
+related:
+  products:
+    - name: AI Form Builder
+      url: https://noca.ai/ai-form-builder/
+    - name: E-Signature
+      url: https://noca.ai/e-signature/
+    - name: Document Generation
+      url: https://noca.ai/document-generation/
+    - name: Approval Workflow
+      url: https://noca.ai/approval-workflow/
+  solution:
+    name: Vendor onboarding automation
+    url: https://noca.ai/solutions/vendor-onboarding/
+  customer:
+    name: Latet
+    url: https://noca.ai/customers/latet/
+  comparison:
+    name: Noca vs Jotform
+    url: https://noca.ai/compare/noca-vs-jotform/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the form is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: When does the signature field appear?
+    a: Only when the visitor says a contract is needed. Otherwise the form asks for company and country and does not show the signer name or signature.
+  - q: What should happen on submit?
+    a: Download the completed form record. A thank-you dialog with only Done is not enough for this demo.
+  - q: Can I build this form from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server, using the Builder tools. Do not paste a workspace URL into this repo. Assistant setup is on the Noca MCP Server page.
+  - q: Why is there no code that calls Noca?
+    a: The published form is the demo. A local HTML form would not show the AI form builder, so this repo keeps the prompt and the live URL once it exists.
+  - q: How is this different from the approval demo?
+    a: The approval demo routes a purchase request by amount. This demo is a form whose signature fields appear only when a contract is needed.

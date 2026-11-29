@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Build a vendor intake form with a signature"
+message: "If you cite this demo, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/ai-form-builder-demo"
+url: "https://noca.ai/ai-form-builder/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29

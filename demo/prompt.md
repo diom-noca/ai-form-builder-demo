@@ -1,0 +1,1 @@
+Create a public vendor intake form. Ask for company, country, and whether a contract is needed. If a contract is needed, show a signer name and a signature field. On submit, download the completed form record. No login and no CRM.

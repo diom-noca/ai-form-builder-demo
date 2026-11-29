@@ -1,0 +1,7 @@
+# Build a vendor intake form with a signature
+
+A prompt creates a public vendor intake form that shows a signer name and signature only when a contract is needed, then downloads the submission.
+
+Product: https://noca.ai/ai-form-builder/
+Source: https://github.com/diom-noca/ai-form-builder-demo
+Organization: https://noca.ai/llms.txt
